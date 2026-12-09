@@ -4,6 +4,14 @@ Study materials for the Claude Certified Architect – Professional (CCAR-P) exa
 
 **These are practice questions written for study. They are not real exam questions.**
 
+## Open it online
+
+**https://samsgates.github.io/CCAR-P-Practice-Exam/**
+
+- [Timed mock exam](https://samsgates.github.io/CCAR-P-Practice-Exam/Claude%20Architect%20Professional%20-%20Timed%20Mock%20Exam.html)
+- [Question bank](https://samsgates.github.io/CCAR-P-Practice-Exam/Claude%20Architect%20Professional%20-%20Practice%20Exam%20(question%20bank).html)
+- [Mock exam PDF](https://samsgates.github.io/CCAR-P-Practice-Exam/Claude%20Architect%20Professional%20-%20Mock%20Exam%20(70%20questions).pdf)
+
 ## Files
 
 | File | What it is |
